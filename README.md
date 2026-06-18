@@ -76,6 +76,14 @@ Example output is available in `Output File`.
 - (Optional) SQLite / MySQL for storage
 
 ---
+## 📊 Project Intro Presentation
+
+You can view the project introduction here:
+
+📁 [Presentation](presentation.pdf)
+
+---
+
 ## 📸 Project Screenshots
 
 ### 🔹 NiFi Flow Design
