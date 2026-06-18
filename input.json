@@ -1,0 +1,12 @@
+{
+  "fine_id": "TF-2024-001",
+  "vehicle_number": "CAB-1234",
+  "driver_name": "Kamal Perera",
+  "offense": "Speeding",
+  "speed_recorded": 95,
+  "speed_limit": 70,
+  "fine_amount": 5000,
+  "location": "Galle Road, Colombo",
+  "officer_id": "PL-456",
+  "date": "2024-06-13"
+}
